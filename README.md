@@ -52,5 +52,5 @@
 
 ---
 ## 👨‍💻 المطوّر
-Developed by: Kareem Gabaye 👨‍💻
+Developed by: Kareem Gabayen 👨‍💻
 
