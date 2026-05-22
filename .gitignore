@@ -1,0 +1,17 @@
+.vs/ 
+[Dd]ebug/ 
+[Rr]elease/ 
+x64/ 
+x86/ 
+obj/ 
+StonePap.91ad8554/ 
+*.obj 
+*.ilk 
+*.pdb 
+*.tlog 
+*.log 
+*.idb 
+*.recipe 
+*.lastbuildstate 
+*.exe 
+*.user
